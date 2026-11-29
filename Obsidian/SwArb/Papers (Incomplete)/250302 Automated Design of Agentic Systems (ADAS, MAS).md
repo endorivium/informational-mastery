@@ -1,4 +1,4 @@
-Hu et al. (15 Aug 2024 | 02 Mar 2026) | [arXiv:2408.08435](https://arxiv.org/abs/2408.08435) | [GitHub](https://github.com/ShengranHu/ADAS)
+Hu et al. (15 Aug 2024 | 02 Mar 2025) | [arXiv:2408.08435](https://arxiv.org/abs/2408.08435) | [GitHub](https://github.com/ShengranHu/ADAS)
 
 **Short Summary**: proposes a new research area *Automated Design of Agentic Systems* where the automatic creation of agentic system design, including the invention of new or combination of existing building blocks.
 presents *Meta Agent Search* as a proof of concept within this new research area, consisting of a *meta agent* that creates new and interesting agents, which are then added to an archive, helping future agent creation

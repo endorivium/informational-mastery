@@ -32,6 +32,17 @@ The goal is to **analyze popular architectures for such agents** (e.g., the Darw
 - summarise self-evolve loop (as demonstrated in DGM and AEv)
 - discuss how the main difference between the two is the evolution of the meta agent itself as opposed to just evolving the main agent itself
 
+**Components of a Self-Evolving Agent**
+- summarise self-evolve loop (as demonstrated in DGM and AEv)
+- discuss how the main difference between the two is the evolution of the meta agent itself as opposed to just evolving the target agent itself
+	- Split into solver, target agent being evolved, and evolver, meta agent doing the evolving
+	- Improvement analysis can be split into: analysis of previous trajectories, construction of possible improvement, devising an edit plan, implementing that plan either after or before validation
+- Analysis can encompass either only failed trajectories, failed and successful trajectories, restricted respository that meta agent has viewing rights to or whole repository that allows full analysis, i.e. difference in analysis and diagnosis depth
+- Since gödel machine adjacent architectures depend on the evaluation of previous agent iterations, HGM expands upon evaluation in terms of score eval (include decendents) and choosing when to evaluate instead of expand
+- MGM then focuses on the expansion part; how to expand and based on what
+	- All architectures use archives of previous agents
+- Depending on the architecture, the meta agent has full access to the whole archive or works with a selec t subset of the archive such as a selected parent (DGM)
+
 1. **Introduction**
 	- percentage of developers using coding agents
 	- train deploy environment gap 

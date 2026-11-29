@@ -1,0 +1,6 @@
+- Add timeline of agents (include initial version and current version where necessary, e.g. DGM)
+- should answer these questions for each model individually and then congegrate them into one unified version
+- instead of focusing on source code vs. harness, it might make more sense to differentiate between real self-evolving agents (i.e. the agents actively evolve parts of their own behaviour) and self-evolving frameworks (i.e. there is a evolver or similar that is not the agent itself and which does not evolve)
+- when the agent is deployed, when do you actually run these loops to make it self-evolve?
+- is there a threshold (benchmark result) for "failed/bad" agents?
+- DGM means agent harness when referring to source code, crossreference if all other papers also mean agent harness/ what exactly they are changing

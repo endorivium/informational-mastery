@@ -25,7 +25,7 @@
 ## Self-Improving Coding Agent (SICA)
 [[250421 Self-Improving Coding Agent (SICA)]]
 - while implementation might look like multi agent system, sub-agents do not exhibit enough autonomous behaviour to qualify as their own agents
-- same loop as [[260302 Automated Design of Agentic Systems (ADAS, MAS)]], keeping an archive of previous agents and becnhmark results, but meta agent (i.e. agent that finds and implements improvement) comes from archive and is not separate, then evaluating the new agent on benchmarks
+- same loop as [[250302 Automated Design of Agentic Systems (ADAS, MAS)]], keeping an archive of previous agents and becnhmark results, but meta agent (i.e. agent that finds and implements improvement) comes from archive and is not separate, then evaluating the new agent on benchmarks
 -  "*our self-improving coding agent is fully self-improving (i.e. there is no distinction between the meta and target agent), and it operates over the agent's full Python codebase*"
 
 ## A-Evolve (AEv)
@@ -36,7 +36,7 @@
 - incorporate an **explicit evolver agent** which diagnoses what to change and when, collaboratively synthesize composable updates and improve both the parametric backbone and the persistent artifact state
 - **only changes persistent artifact state** (pg 12) of the target agent, does not evolve the evolver agent
 ## Meta Agent Search (ADAS, MAS)
-[[260302 Automated Design of Agentic Systems (ADAS, MAS)]]
+[[250302 Automated Design of Agentic Systems (ADAS, MAS)]]
 - MAS is split into Design - Evaluation - Update steps, involving a meta agent and an archive of designed agents
 	- designs a new agent via a high-level description of a new idea for an agentic system
 	- then implements it
