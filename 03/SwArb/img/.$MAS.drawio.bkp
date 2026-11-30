@@ -1,0 +1,16 @@
+<mxfile host="Electron">
+  <diagram name="Page-1" id="V-xUkFTpF2oUkhnBXI2U">
+    <mxGraphModel dx="975" dy="592" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="BukruQQZhEOuoYGSUODo-1" parent="1" style="html=1;whiteSpace=wrap;shape=isoCube2;backgroundOutline=1;isoAngle=15;" value="" vertex="1">
+          <mxGeometry height="100" width="90" x="130" y="150" as="geometry" />
+        </mxCell>
+        <mxCell id="BukruQQZhEOuoYGSUODo-2" parent="1" style="shape=singleArrow;whiteSpace=wrap;html=1;arrowWidth=0.4593103448275792;arrowSize=0.2879310344827587;" value="" vertex="1">
+          <mxGeometry height="50" width="100" x="240" y="180" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
