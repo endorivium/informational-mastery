@@ -1,0 +1,19 @@
+- nachname ausschreiben, kontaktdaten fehlen
+- zu lang (20 seiten statt max 10)
+- falsche schrift (calibri statt new times roman)
+- hyperlinks
+- keine ganzen sätze in titel
+
+- full name, contact data
+- too long (20 pages)
+- wrong font (calibri)
+- body text should be uniformly black (hyperlinks)
+- abstract has wrong format
+- abstract does not adequately summarize the paper and gives too much detail
+- citation should come after author
+- each sentence should cite its source
+- headings should not contribute to the information in the body text
+- shorten introduction
+	- research questions should be clearly stated/mentioned in text (not just in headings)
+	- RQs should be answered later in paper, no half-answers in intro
+- hyperlinks are questionable

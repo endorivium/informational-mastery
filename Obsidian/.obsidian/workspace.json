@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "SwArb/Open Notes.md",
+                "file": "SwArb/Review.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Open Notes"
+              "title": "Review"
             }
           }
         ]
@@ -173,8 +173,15 @@
   },
   "active": "05fe09da96493078",
   "lastOpenFiles": [
-    "SwArb/Outline Notes.md",
+    "SLP/Core Papers Summary.md",
+    "SwArb/Review.md",
+    "SLP/Research Notes.md",
+    "SLP/Pitch.md",
+    "SLP/Project Notes.md",
+    "SLP/261112 Notes.md",
+    "SLP/261029 Notes.md",
     "SwArb/Open Notes.md",
+    "SwArb/Outline Notes.md",
     "Images/Pasted image 20261115211408.png",
     "SwArb/Papers (Incomplete)/251029 Huxley-Gödel Machine (HGM).md",
     "SwArb/Surveys/250831 Fang Survey of SEAI Agents.md",
@@ -193,12 +200,6 @@
     "SwArb/Papers (Incomplete)/260815 Evo-Harness (EH).md",
     "SwArb/Definitions.md",
     "2026-11-19.md",
-    "SwArb/Articles/AI Agents.md",
-    "SwArb/AI Usage Survey Results.md",
-    "SwArb/Research Question.md",
-    "SwArb/Notes.md",
-    "Buchmesse.md",
-    "SwArb/Articles/Architecture of an LLM (simplified).md",
     "Images/Pasted image 20261112164606.png",
     "Images/Pasted image 20261112173051.png",
     "Images/Pasted image 20261112180232.png",
