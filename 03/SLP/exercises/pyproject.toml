@@ -1,0 +1,35 @@
+[project]
+name = "slp-ws2627"
+version = "0.1.0"
+description = "Speech and Language Processing - WS 2026/27 - TH Rosenheim"
+readme = "README.md"
+authors = [
+    { name = "Sebastian Bayerl", email = "me@sebastianbayerl.de" }
+]
+requires-python = ">=3.14"
+dependencies = [
+    "accelerate>=1.1.0",
+    "audb>=1.15.0",
+    "bert-score>=0.3.13",
+    "ipython>=9.17.1",
+    "jiwer>=4.0.0",
+    "jupyterlab>=4.6.4",
+    "librosa>=1.0.0",
+    "matplotlib",
+    "nltk>=3.9.1",
+    "numpy",
+    "opensmile>=2.6.0",
+    "pandas",
+    "parlo-loader[huggingface,notebook,torch]",
+    "praat-parselmouth>=0.4.7",
+    "pyperclip>=1.11.0",
+    "scikit-learn>=1.9.1",
+    "scipy",
+    "speechbrain>=1.1.2",
+    "torch>=2.14.1",
+    "torchaudio>=2.11.0",
+    "transformers>=5.20.2",
+]
+
+[tool.uv.sources]
+parlo-loader = { git = "https://github.com/patientzero/parlo-loader.git" }
