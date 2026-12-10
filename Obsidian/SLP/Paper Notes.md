@@ -1,0 +1,3 @@
+- Kumar p. 2; "The application of deep learning or multi-modal approaches [6, 10] requires massive datasets as well as substantial computational resources."
+	- our data set is small, so using XGBoost which is suitable for small data sets is advantageous
+- if we want to classify first dementia and non-dementia and then dementia and memory impaired, then we need to watch out for class imbalance when reporting accuracy

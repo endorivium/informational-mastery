@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "SwArb/Review.md",
+                "file": "SLP/Papers/260828 Using Explainable Machine Learning (SVM, XGBoost).md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Review"
+              "title": "260828 Using Explainable Machine Learning (SVM, XGBoost)"
             }
           }
         ]
@@ -83,7 +83,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 365.5
+    "width": 200
   },
   "right": {
     "id": "f9066d28a41606fb",
@@ -173,13 +173,25 @@
   },
   "active": "05fe09da96493078",
   "lastOpenFiles": [
+    "SLP/Papers/250531 SHAP for Feature Selection.md",
+    "SLP/Methodology.md",
+    "Pasted image 20261209205824.png",
+    "SLP/Paper Notes.md",
+    "SLP/Research Notes.md",
+    "Pasted image 20261209201436.png",
+    "Pasted image 20261209201047.png",
+    "SLP/Papers/260828 Using Explainable Machine Learning (SVM, XGBoost).md",
+    "Pasted image 20261209200818.png",
+    "Pasted image 20261209200804.png",
+    "SLP/Papers/Other Sources.md",
+    "SLP/Meeting Notes.md",
+    "SLP/Papers/240618 Discovering Invariant Patterns of Cognitive Decline.md",
+    "SLP/261112 Notes.md",
+    "SLP/Papers",
     "SLP/Core Papers Summary.md",
     "SwArb/Review.md",
-    "SLP/Research Notes.md",
     "SLP/Pitch.md",
     "SLP/Project Notes.md",
-    "SLP/261112 Notes.md",
-    "SLP/261029 Notes.md",
     "SwArb/Open Notes.md",
     "SwArb/Outline Notes.md",
     "Images/Pasted image 20261115211408.png",
@@ -194,12 +206,6 @@
     "SwArb/Papers (Incomplete)/250302 Automated Design of Agentic Systems (ADAS, MAS).md",
     "SwArb/Papers (Incomplete)/260313 A-Evolve.md",
     "SwArb/Papers (Incomplete)/260807 Mendel Goedel Machine (MGM).md",
-    "SwArb/Outline Iterations.md",
-    "SwArb/Agent Notes.md",
-    "SwArb/Papers (Incomplete)/260330 Meta-Harness.md",
-    "SwArb/Papers (Incomplete)/260815 Evo-Harness (EH).md",
-    "SwArb/Definitions.md",
-    "2026-11-19.md",
     "Images/Pasted image 20261112164606.png",
     "Images/Pasted image 20261112173051.png",
     "Images/Pasted image 20261112180232.png",
@@ -208,12 +214,7 @@
     "Current Semester",
     "SS2025",
     "WS2026",
-    "Images/Pasted image 20261109173219.png",
-    "Images/Pasted image 20261109074656.png",
     "SwArb/Surveys",
-    "Images/Pasted image 20261106154825.png",
-    "Images/Pasted image 20261106231630.png",
-    "Images/Pasted image 20261106230819.png",
     "SwArb/Definitions"
   ]
 }

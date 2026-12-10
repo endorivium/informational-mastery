@@ -1,15 +1,10 @@
-- nachname ausschreiben, kontaktdaten fehlen
-- zu lang (20 seiten statt max 10)
-- falsche schrift (calibri statt new times roman)
-- hyperlinks
-- keine ganzen sätze in titel
-
 - full name, contact data
 - too long (20 pages)
 - wrong font (calibri)
 - body text should be uniformly black (hyperlinks)
 - abstract has wrong format
 - abstract does not adequately summarize the paper and gives too much detail
+- appendix should come last
 - citation should come after author
 - each sentence should cite its source
 - headings should not contribute to the information in the body text
@@ -17,3 +12,52 @@
 	- research questions should be clearly stated/mentioned in text (not just in headings)
 	- RQs should be answered later in paper, no half-answers in intro
 - hyperlinks are questionable
+
+# Notes
+- abstract confusing to read and does not tell me goal of paper, methodology (compares two runs but what does DGM-H have to do with that) and result
+- intro feels disconnected from sentence to sentence, hard to immediately understand relevance between sentences
+- confusing questions that don't lead the argumentation very well
+- sentences in titles vs non-sentences in titles
+- C question does not align with content; asks if task agent can be improved for proof grading but answers if editing procedures can be carried over between domains
+- **research question:** examines DGM and DGM-H and compares them in terms of "*who designs the change, which code the agent can modify, and how the researchers judge whether it succeeds*" to trace how each architecture produces successors
+- comparison DGM and DGM Greedy?
+- DGM-H comparison (to what?) to identify transferability of capabilities from one task to a different one
+- vague methodology
+- citations should come after authors and algorithm names else end of sentence
+- preemptively answers research questions in introduction; goes over experiments and functionality of architectures that were not previously explained and should be mentioned in-depth at a later point in the paper
+- avoid overly describing the paper versions unless it is necessary for argumentation (e.g. "DGM preprint of May 29, 2025" "A-Evolve position paper"); p.3 sect 5 describes DGM preprint version with date but later versions does not change this
+- II.A.1 second paragraph is not relevant to title of section
+- p. 4 III.A redefines harness and reiterates DGM uses fixed LLM weights
+- p. 4 III.A right column, makes it sound like A would usually be discarded
+- p. 4 III.A right col, recounts modifications that were found during DGM runs, not relevant to current section however (which is parent selection and child generation)
+- disjointed paragraph structures that name components of the relevant paper but never draws a conclusion for why the component might be important and aid the architecture
+- ablation study condition was named in earlier section (DGM Greedy) but name was not reused > confusing to read
+- figure 1, unclear labelling "Another archived version", does it mean a copy? (chosen parent is actually the copy, though)
+- p. 5, question if these experiment results are relevant to the RQs
+- p. 5 give definition for capability diversity, question: does each solved task in turn increase capability diversity and signify that it was retained?
+- p. 5 give all ablation conditions a name, not only one of them
+- p. 6 refer to table when talking about data in table
+- p. 6 should give more context when mentioning other papers (was confusing to suddenly read about staircases)
+- p. 7, abbreviations should be introduced at first mention and don't need to be introduced at all if there is a nomenclature
+- p. 7, unclear naming "Algorithm 1"
+- p. 8, alludes to possible experiments that would make architectures comparable > unrelevant hypotheticals
+- paper could benefit from a definitions section or definitions should come at least before they are being used
+- p. 9 left col, discusses differences 
+- p. 10, keeps mentioning the type of model that was used but does not appear relevant to the argumentation
+- DGM-H parent selection rule that was mentioned on p. 8 also appears on p. 10 with equation now, question why it was mentioned on p. 8
+- p. 10, stick to uniform naming by e.g. explaining the role of the task agent and then either keep calling it by its role or referring to it as task agent (ablation condition calls it task agent, body calls it grader due to domain)
+- repeatedly runs into the problem of models not being comparable since the test parameters are not the same
+- clarify goal of paper: 
+	- comparison between two architectures? > compare only components that are comparable
+	- develop a testing concept? > put concept in same place instead of jumping back and forth
+	- can do both but should separate them more and write segues to transition between sections and also state more clearly the goal of each section
+- heading labels are wrong in appendix, should be letters and then numeric
+- proposes ways to test aspects of the architectures since the available data is insufficient/not comparable > should mention this in intro
+- format equations to be more readable
+- conclusion should summarize most important findings but instead just summarizes experiment details again
+- p. 16 table VII, confusing claims that are either just the text, i.e. how an architecture works, or too granular and detailed, e.g. grade error
+- p. 15 retention check, finds two children with exact same 200 tasks as parents
+- p. 15 appendix A.B does not seem necessary since it seems to just list experiment details or results without drawing conclusions, i.e. why is this section relevant? is not referred to in the text and does not present isolated conclusions
+- p. 17 experiment proposal, seems to have several (unstated) goals, such as testing if grade formatting error results in too strong of a bias/ hides the effectiveness of the original grader or testing for higher cost advantage
+- readability would be improved by an introduction of used terms that are then uniformly used across the whole text
+- paper needs to clarify more clearly
