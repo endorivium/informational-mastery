@@ -2,7 +2,7 @@ Oiza-Zapata and Gallardo-Antolin (31 May 25) | [mdpi]([https://doi.org/10.3390/e
 
 **Summary:**
 
-- un
+- baseline results of the models
 ![[Pasted image 20261209201047.png]]
 
 - p.2 "(In the scenario of limited data set both in scope and availability,) traditional ML models are frequently preferred over computationally intensive Deep Learning (DL) approaches due to their comparatively lower labeled data and resource demands"
