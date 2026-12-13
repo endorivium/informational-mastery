@@ -1,0 +1,33 @@
+Zhang et al. (19 Mar 2026 | 01 Nov 2026) | [arxiv](https://arxiv.org/abs/2603.19461v2)
+
+- DGM has a fixed instruction-generation step (i.e. the loop that governs self-improvement)
+	- DGM only improves in coding domain since task domain and improvement domain is the same (coding)
+	- DGM relies on alignment between evaluation task and self-modification task for self-improvement but in other agents, these might be different (poetry writing agent)
+- **Hyperagent:** "self-referential agents that can in principle self-improve for any computable task (...) (improves) how it solves tasks but also how it generates future improvements" p.4
+	- *task agent* solves a given task
+	- *meta agent* modifies agents and generates new ones
+	- hyperagent combines the two into one self-referential, modifiable program; improvement mechanism is also subject to modification
+	- call this **metacognitive self-modification**
+- **Darwin Gödel Machine Hyperagents**: combines open-ended exploration from DGM with metacognitive self-modification from DGM-H
+	-  "Parent selection is probabilistic and proportional to a hyperagent’s performance, and inversely proportional to the number of children that successfully compiled, biasing sampling toward hyperagents that perform well and generate strong descendants while preserving exploration" p.5
+- experiment baselines
+	- **DGM-H**
+	- **DGM-H w/o self-improve**: meta agent is fixed/ initial meta agent is used for entire run
+	- **DGM-H w/o open-ended exploration**: removes archive, latest hyperagent automatically becomes parent
+	- **DGM-custom**: original DGM fails to improve in domains other than coding, so DGM-custom has a manually customized instruction-generation mechanism for the target domain
+- domains
+	- coding: Polyglot benchmark
+	- paper review: simulated conference peer review task, must predict binary accept/reject decision that were previously done by humans
+	- robotics reward design: design the reward function for reinforcement learning of robot, measures how well the robot achieves desired behaviour
+	- olympiad-level math grading: grade solutions to olympiad-level math problems, measured by accuracy with respect to expert human grades
+- run each method 5 times, same experimental settings as in DGM (identical FM, 80 iterations)
+- paper review
+	- initial agents fails (0.0 score), mentions that this "reflects an interface failure rather than zero paper-review ability of the underlying FM, so part of the early improvement consists of learning the task interface"
+	- original DGM fails paper review and robotics reward tests > custom version significantly improves
+- "To quantify a meta agent’s ability to generate improved task agents, we introduce the *improvement@k (imp@k)* metric. Given an initial meta agent M , an initial task agent A, an agent-generation algorithm (e.g., DGM or DGM-H variants), and a fixed task, M is allowed to generate up to k new task agents from A and its descendants using the specified algorithm"
+	- imp@k is the improvement in test performance from the initial task agent to the best-performing generated task agent after k new task agents
+	- measures how effectively a meta agent can produce improved variants with the given iteration limit
+- math grading transfer test
+	- regardless of agent-generation algorithm, initial meta agent has little to no ability to improve in this domain
+	- transferring custom DGM from other tasks yields no improvement, it cannot improve in a previously unseen domain
+	- hyperagents optimized in other domains demonstrate transferable ability to generate improved task agents in new domain

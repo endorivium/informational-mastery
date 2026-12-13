@@ -1,0 +1,3 @@
+- mention that outer loop of DGM is fixed
+- add abbreviations before introduction
+- clarify that the original DGM only applies to coding agents (cf. DGM Hyperagent)

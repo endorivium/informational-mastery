@@ -13,7 +13,7 @@
 	- RQs should be answered later in paper, no half-answers in intro
 - hyperlinks are questionable
 
-# Notes
+# Notes (first read)
 - abstract confusing to read and does not tell me goal of paper, methodology (compares two runs but what does DGM-H have to do with that) and result
 - intro feels disconnected from sentence to sentence, hard to immediately understand relevance between sentences
 - confusing questions that don't lead the argumentation very well
@@ -51,7 +51,6 @@
 	- comparison between two architectures? > compare only components that are comparable
 	- develop a testing concept? > put concept in same place instead of jumping back and forth
 	- can do both but should separate them more and write segues to transition between sections and also state more clearly the goal of each section
-- heading labels are wrong in appendix, should be letters and then numeric
 - proposes ways to test aspects of the architectures since the available data is insufficient/not comparable > should mention this in intro
 - format equations to be more readable
 - conclusion should summarize most important findings but instead just summarizes experiment details again
@@ -61,3 +60,20 @@
 - p. 17 experiment proposal, seems to have several (unstated) goals, such as testing if grade formatting error results in too strong of a bias/ hides the effectiveness of the original grader or testing for higher cost advantage
 - readability would be improved by an introduction of used terms that are then uniformly used across the whole text
 - paper needs to clarify more clearly
+
+# Notes (second read)
+*summary*:
+- preemptively went over several questions that are non-questions in the introduction and should be answered in the literature review
+- gave an incomplete foundational overview of self-modification (evolution target, proof via evaluation tests, meaning of evaluation tests, model of DGM-H)
+
+- paper seemingly assumes that reader has read DGM and Hyperagents paper
+- incomprehensible start in abstract and introduction
+- would be better to do a Swalesian introduction or to structure it a bit more clearly
+	- mention DGM and its shortcomings and why Hyperagents and DGM-H were introduced
+	- go over methodology
+- write more connecting sentences, mark examples more clearly
+- writing is unclear in which architecture it is currently talking about
+- there are too many hypothetical examples
+- avoid non-repetition, scientific text should be precise which means sometimes repeating the same word to describe the same concept
+- puts focus on wrong aspect of DGM architecture (p.4), explains selection rule but not why it was implemented that way, explains ablation condition w/o archive but does not conclude the usefulness of the archive in turn
+- for several sections, it is hard to understand what the goal is, what the end goal or conclusion of the current text is and why it is being explained
